@@ -1,0 +1,48 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS
+*.log
+
+# Runtime / test server data
+run/
+cache/
+libraries/
+versions/
+seedcheck/
+stats.db
+stats.db-*
+
+# Archives
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+
+# Agent / local tool state
+.agents/
+.cloud-attachments/
+.freebuff/
+
+# Dev artifacts (debug screenshots / frame dumps) - project root only.
+# src/main/resources/server-icon.png is required and is NOT ignored.
+/*.png
+/*.jpg
+/*.jpeg
+/*.mp4
+/video_info.json
+/tooltips/
+/video_frames/
+/video_frames_all/
+/video_titles/

@@ -1,0 +1,35 @@
+name: meteus
+version: '${version}'
+main: com.meteus.MeteusPlugin
+loader: com.meteus.MeteusLoader
+api-version: '1.21.11'
+description: Kit FFA (meteus) - mutual-consent 1v1 kit duels, no lobby, flat arenas.
+folia-supported: false
+authors:
+  - meteus
+dependencies:
+  server:
+    Citizens:
+      load: BEFORE
+      required: false
+      join-classpath: true
+    ViaVersion:
+      load: BEFORE
+      required: false
+      join-classpath: true
+permissions:
+  meteus.admin:
+    description: Kit admin and debug commands
+    default: op
+  meteus.staff:
+    description: 운영진 명령(/staff) — 채팅 금지
+    default: false
+  meteus.staff.mute:
+    description: 운영진 채팅 금지 명령(/staff) 사용 권한
+    default: false
+  meteus.owner:
+    description: 최고 관리자 전용 — 랭크 계층 검사 면제
+    default: false
+  imagemotd.admin:
+    description: ImageMOTD 관리 명령(/imagemotd) 권한
+    default: op
